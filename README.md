@@ -53,10 +53,22 @@ Quero ampliar minha stack e estudar as tecnologias abaixo:
 ## 📊 Linguagens mais utilizadas
 
 <div align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=0ne4rthur&layout=compact&theme=transparent&hide_border=true&langs_count=6"
-    alt="Linguagens mais utilizadas nos meus repositórios"
-  />
+  <a href="https://github.com/0ne4rthur?tab=repositories">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://raw.githubusercontent.com/0ne4rthur/0ne4rthur/output/top-langs-dark.svg"
+      />
+      <source
+        media="(prefers-color-scheme: light)"
+        srcset="https://raw.githubusercontent.com/0ne4rthur/0ne4rthur/output/top-langs.svg"
+      />
+      <img
+        src="https://raw.githubusercontent.com/0ne4rthur/0ne4rthur/output/top-langs.svg"
+        alt="Linguagens mais utilizadas nos meus repositórios públicos"
+      />
+    </picture>
+  </a>
 </div>
 
 ## 📈 Minha atividade no GitHub
