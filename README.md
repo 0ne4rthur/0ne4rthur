@@ -1,12 +1,12 @@
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:262626,100:9CA3AF&height=190&section=header&text=Arthur%20Silva&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=Desenvolvedor%20Front-End%20J%C3%BAnior&descSize=18&descAlignY=58"
-    alt="Banner de Arthur Silva — Desenvolvedor Front-End Júnior"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:262626,100:9CA3AF&height=190&section=header&text=Arthur%20Silva&fontSize=46&fontColor=FFFFFF&fontAlignY=36&desc=Desenvolvimento%20de%20Software%20com%20IA&descSize=18&descAlignY=58"
+    alt="Banner de Arthur Silva — Desenvolvimento de software com IA"
     width="100%"
   />
 
   <p>
-    Estudante de desenvolvimento web, aprendendo na prática e construindo projetos para evoluir um pouco a cada dia.
+    Desenvolvendo programas para Windows e Android com inteligência artificial e evoluindo na construção de aplicações web e sistemas integrados.
   </p>
 
   <a href="https://www.linkedin.com/in/arthur-schimanski-2328b8220">
@@ -21,34 +21,43 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou **Desenvolvedor Front-End Júnior e estudante da área de tecnologia**. Estou aprimorando meus conhecimentos em HTML, CSS e JavaScript por meio de exercícios e projetos práticos.
+Sou estudante de tecnologia e desenvolvedor em constante evolução. Atualmente, desenvolvo programas para **Windows e Android com o apoio da inteligência artificial (IA)**, utilizando projetos práticos para aprimorar meus conhecimentos em desenvolvimento de software.
 
-Meu objetivo é construir interfaces web funcionais, responsivas e bem organizadas, enquanto fortaleço minha base em desenvolvimento.
+Tenho interesse em aplicações web, automação de processos e sistemas de gestão financeira e administrativa. Busco criar soluções funcionais, organizadas e seguras, aprendendo desde a construção de interfaces até a integração entre sistemas.
 
 ## 🧰 Tecnologias que estou praticando
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML5, CSS3 e JavaScript" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github" alt="HTML5, CSS3, JavaScript, Git e GitHub" />
 </div>
 
-## 🌱 Próximos passos
+- **HTML, CSS e JavaScript** — interfaces web e aplicações modulares.
+- **Git e GitHub** — controle de versão, organização e evolução de projetos.
+- **Inteligência artificial** — apoio à programação, revisão de código, documentação e resolução de problemas.
 
-Quero ampliar minha stack e estudar as tecnologias abaixo:
+## 🌱 Tecnologias que estou aprendendo
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=react,ts,nodejs,git,github" alt="React, TypeScript, Node.js, Git e GitHub" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,react,ts" alt="Node.js, Express, PostgreSQL, React e TypeScript" />
 </div>
 
-- **React** — desenvolvimento de interfaces por componentes.
-- **TypeScript** — adicionar tipagem ao JavaScript.
-- **Node.js** — conhecer o desenvolvimento com JavaScript no ambiente de servidor.
-- **Git e GitHub** — aprimorar o controle de versão e a colaboração em projetos.
+| Área | Tecnologias e conhecimentos em estudo |
+| --- | --- |
+| Backend | Node.js, Fastify e Express |
+| Banco de dados | PostgreSQL |
+| Integrações | APIs REST, webhooks e comunicação entre sistemas |
+| Frontend | React e TypeScript |
+| Automação financeira | APIs bancárias, Pix, boletos e conciliação bancária |
+| Comunicação | Automação de e-mails e serviços como Brevo |
+| Segurança e qualidade | Autenticação, permissões, proteção de dados, testes e auditoria |
 
 ## 🎯 No momento
 
-- 📌 Praticando os fundamentos de HTML, CSS e JavaScript.
-- 🧪 Desenvolvendo projetos para aplicar o que aprendo.
-- 🚀 Preparando meu portfólio e evoluindo minha organização de código.
+- 💻 Desenvolvendo programas para Windows e Android com apoio de IA.
+- 🌐 Aprimorando aplicações web com HTML, CSS e JavaScript.
+- ⚙️ Estudando desenvolvimento backend, bancos de dados e integrações por API.
+- 🤖 Explorando a automação de processos e soluções para gestão financeira.
+- 🚀 Evoluindo meu portfólio com projetos práticos e aprendizado contínuo.
 
 ## 📊 Linguagens mais utilizadas
 
